@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: BakırçayCBS (İzmir Bakırçay University GIS Community)
+  link: https://sdanacioglu.github.io/30daymapchallenge-2026/koleksiyon.html
+  year: 2026
+  description: Thirty maps by students and mentors of the İzmir Bakırçay University GIS Community, including a shared campus map, an OpenStreetMap mapathon and a pen-and-paper day.
+
 - creator: IGN - Institut National de Géographie et d'Information Forestière
   link: https://www.ign.fr/mag/30DayMapChallenge-30-jours-30-cartes-pour-celebrer-la-creativite-cartographique
   year: 2025
