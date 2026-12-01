@@ -13,47 +13,92 @@
 - creator: Jyoti (@geo_ti)
   link: https://geo-ti.github.io/portfolio/projects/map_ch_2026.html
   year: 2026
-  description: Collection of maps created during the challenge in 2026
+  description: Collection of maps created during the challenge in 2026.
+
 - creator: BakırçayCBS (İzmir Bakırçay University GIS Community)
   link: https://sdanacioglu.github.io/30daymapchallenge-2026/koleksiyon.html
   year: 2026
   description: Thirty maps by students and mentors of the İzmir Bakırçay University GIS Community, including a shared campus map, an OpenStreetMap mapathon and a pen-and-paper day.
+
+- creator: Alcaldía Distrital de Barranquilla
+  link: https://catastro.barranquilla.gov.co/30daychallenge-2026/
+  year: 2026
+  description: "A gallery of maps created by the team at Barranquilla's District Mayor's Office in 2026."
+
 - creator: Florent RICHARD
   link: https://florentrichard.codeberg.page/30daymapchallenge/2026.html
   year: 2026
-  description: A gallery of maps created by Florent RICHARD in 2026, originally posted on Mastodon
+  description: A gallery of maps created by Florent RICHARD in 2026, originally posted on Mastodon.
 
-- creator: Florent RICHARD
-  link: https://florentrichard.codeberg.page/30daymapchallenge/2025.html
-  year: 2025
-  description: A gallery of maps created by Florent RICHARD in 2025, originally posted on Mastodon
 - creator: Xiao Cui
   link: https://666xiao666.github.io/30DayMapChallenge2026_XC/Map30Day_2026_collection.html
   year: 2026
-  description: A personal map collection for 30DayMapChallenge 2026
+  description: A personal map collection for 30DayMapChallenge 2026.
 
 - creator: GIS Specialist
   link: https://gisspecialist.it/30daymapchallenge2026/gallery/
   year: 2026
   description: 30 maps of Veneto, Italy and the world, made with QGIS and Python.
-  
+
 - creator: squidmaps
   link: https://mapchallengegallery.squidmaps.io/
   year: 2026
   description: A community gallery of 2026 challenge maps, collected automatically from public Bluesky and Mastodon posts and browsable by day and theme.
+
 - creator: Antonis Kazoulidis
   link: https://portfolio.kazoulidis.com/projects/30-day-map-challenge/2026
   year: 2026
   description: Maps for the 2026 challenge from my GIS portfolio, mostly about Greece.
+
 - creator: Jonathan Westberry
   link: https://jonathan-westberry.com/maps/30daymapchallenge-2026/
   year: 2026
   description: Maps made for the 2026 challenge, added through November.
 
+- creator: Barış Parlatangiller
+  link: https://barisparlatangiller.github.io/
+  year: 2026
+  description: 30 interactive maps in 10 cities, each built from open data with its own site, code and data pipeline.
+
+- creator: Courtney Yatteau (@cyatteau)
+  link: https://github.com/cyatteau/30-day-map-challenge-2026
+  year: 2026
+  description: "One Map That Grows: 30 interactive mapping experiments in 30 days, exploring modern web mapping, creative cartography, and the ArcGIS Maps SDK for JavaScript."
+
+- creator: Gloucestershire Wildlife Trust Evidence Team
+  link: https://www.gcer.co.uk/30-day-map-gallery/
+  year: 2026
+  description: Maps with an overarching theme of wildlife and nature recovery evidence, produced with each of the mapping methods used by the team.
+
+- creator: Kabir Jain
+  link: https://kabirakabira.github.io/projects/30-day-map.html
+  year: 2026
+  description: A collection of maps for the 2026 #30DayMapChallenge made in R and ArcGIS.
+
+- creator: Jose Gregorio Rincon Albarracin
+  link: https://jgregoriorincon.github.io/30DayMapChallenge-2026/
+  year: 2026
+  description: A collection of maps made with RustGIS for the 2026 challenge.
+
+- creator: Florent RICHARD
+  link: https://florentrichard.codeberg.page/30daymapchallenge/2025.html
+  year: 2025
+  description: A gallery of maps created by Florent RICHARD in 2025, originally posted on Mastodon.
+
+- creator: Alcaldía Distrital de Barranquilla
+  link: https://catastro.barranquilla.gov.co/30daychallenge-2025/
+  year: 2025
+  description: "A gallery of maps created by the team at Barranquilla's District Mayor's Office in 2025."
+
 - creator: IGN - Institut National de Géographie et d'Information Forestière
   link: https://www.ign.fr/mag/30DayMapChallenge-30-jours-30-cartes-pour-celebrer-la-creativite-cartographique
   year: 2025
   description: A gallery of maps created by a bunch of IGN volunteers in 2025
+
+- creator: Shira Ellenson
+  link: https://www.linkedin.com/pulse/30-days-maps-recap-my-30daymapchallenge-shira-ellenson-gisp-nlegc/
+  year: 2024
+  description: Daily maps for all 30 days of the challenge.
 
 - creator: IGN - Institut National de Géographie et d'Information Forestière
   link: https://www.ign.fr/mag/30-cartes-pour-voir-le-territoire-autrement
@@ -1029,13 +1074,3 @@
   link: https://next-generation-cartographers.github.io/resources/30daymapchallenge/2025/
   year: 2025
   description: Team gallery from a group that supports and mentors early career cartographers, where members shared work, gave feedback and learned from each other.
-  
-- creator: Alcaldía Distrital de Barranquilla
-  link: https://catastro.barranquilla.gov.co/30daychallenge-2025/
-  year: 2025
-  description: "A gallery of maps created by the team at Barranquilla's District Mayor's Office in 2025."
-
-- creator: Alcaldía Distrital de Barranquilla
-  link: https://catastro.barranquilla.gov.co/30daychallenge-2026/
-  year: 2026
-  description: "A gallery of maps created by the team at Barranquilla's District Mayor's Office in 2026."
