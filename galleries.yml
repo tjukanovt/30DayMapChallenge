@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Sara Aharon
+  link: https://saraaharon.github.io/30days.html
+  year: 2026
+  description: One map a day. Made in Python with open data.
+
 - creator: Jyoti (@geo_ti)
   link: https://geo-ti.github.io/portfolio/projects/map_ch_2026.html
   year: 2026
