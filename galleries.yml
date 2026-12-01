@@ -10,6 +10,106 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Mapbox
+  link: https://www.mapbox.com/30daymapchallenge
+  year: 2026
+  description: Featured community maps from the 2026 challenge, which Mapbox sponsored.
+
+- creator: Esri ArcGIS Pro team
+  link: https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/the-arcgis-pro-team-takes-on-the-2026-30-day-map-challenge
+  year: 2026
+  description: Members of the ArcGIS Pro team made a map for every day of the 2026 challenge.
+
+- creator: Stamen Design
+  link: https://stamen.com/30daymapchallenge-2026-roundup-part-two/
+  year: 2026
+  description: Team roundup of Stamen's 2026 maps, linking to the full set on their challenge page.
+
+- creator: QWAST-GIS
+  link: https://www.qwast-gis.com/l/30daymapchallenge-2026/
+  year: 2026
+  description: Dutch-focused maps made in QGIS, each with its data sources listed.
+
+- creator: Walker Data
+  link: https://walker-data.com/map-challenge-2026
+  year: 2026
+  description: Thirty maps of energy infrastructure, one for each daily prompt.
+
+- creator: Milan Janosov
+  link: https://milanjanosov.substack.com/p/30daymapchallenge-2026
+  year: 2026
+  description: A selection of 2026 maps with write-ups, starting from points of interest in Budapest.
+
+- creator: Maxwell Howe
+  link: https://maxwellhowegis.com/30-day-maps/
+  year: 2026
+  description: New England maps of lighthouses, rivers, shipwrecks, railroads and place names.
+
+- creator: Paul Gibbs
+  link: https://paulgibbs3rd.github.io/30DayMapChallenge2026/
+  year: 2026
+  description: Interactive ArcGIS and static maps, largely of Seattle and the Pacific Northwest.
+
+- creator: Adam Roberts
+  link: https://abenrob.github.io/30daymap2026/
+  year: 2026
+  description: Daily maps and write-ups testing geospatial tools such as STAC, COGs, DuckDB, Overture and Blender.
+
+- creator: Fernando Dorantes Nieto
+  link: https://github.com/FerDoranNie/Repo30DayMapChallenge2026
+  year: 2026
+  description: Spanish-language maps, mostly of Mexico, made in R and Python with GBIF, CONABIO, INEGI and Landsat data.
+
+- creator: Lino Galiana
+  link: https://linogaliana.github.io/30daymapchallenge2026/
+  year: 2026
+  description: French-language Quarto site of daily maps from public statistics, built with DuckDB and Observable Plot.
+
+- creator: Melanie van Enter
+  link: https://github.com/mvanenter/map-challenge-2026
+  year: 2026
+  description: Maps for nearly every day of the challenge, from Starlink to Iceland and Sicily.
+
+- creator: bdgroves
+  link: https://brooksgroves.com/30DayMapChallenge/2026/
+  year: 2026
+  description: Daily maps of Groveland, California and the Pacific Northwest, made with Mapbox.
+
+- creator: James Tan Song En
+  link: https://github.com/jamestansongen/30DayMapChallenge2026
+  year: 2026
+  description: Maps from open data across Rio, Zürich, Berlin, Melbourne, Vienna and the UK, with a write-up per day.
+
+- creator: amitrm
+  link: https://amitrm.github.io/2026-30d-maps/
+  year: 2026
+  description: "A Chicago series on who gets to move through the city: transit access, crashes, noise and ghost buses."
+
+- creator: María Victoria León Parra
+  link: https://github.com/mvlparra-lab/30DayMapChallenge-2026
+  year: 2026
+  description: Python and R maps, many of Spain, several adapted from credited tutorials.
+
+- creator: cordilleran
+  link: https://cordilleran.github.io/MapChallenge2026/
+  year: 2026
+  description: R maps of rivers, terrain and themed experiments around the Kettle River and Lake Superior.
+
+- creator: Gautami Kasat
+  link: https://github.com/gautamik01/30-day-map-challenge-2026
+  year: 2026
+  description: "Two threads: US data centers and their water, power and climate risk, and city senses, with a notebook per map."
+
+- creator: TrevorKap
+  link: https://github.com/TrevorKap/30DayMapChallenge2026
+  year: 2026
+  description: Interactive Mapbox GL JS and CARTO web maps on mixed themes, from aurora to subway networks.
+
+- creator: Josep Ferrer
+  link: https://github.com/iamjosepferrer/30daymapchallenge
+  year: 2026
+  description: Europe-focused maps, each built around one finding, with open data, Python code and methods.
+
 - creator: Jyoti (@geo_ti)
   link: https://geo-ti.github.io/portfolio/projects/map_ch_2026.html
   year: 2026
