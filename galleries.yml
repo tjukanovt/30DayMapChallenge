@@ -10,6 +10,30 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Esri StoryScape
+  link: https://storyscape-esriwhere.hub.arcgis.com/pages/november-2026-thirty-days-of-maps#daily-maps
+  year: 2026
+
+- creator: Kumoy
+  link: https://30daymapchallenge.kumoy.io/en/2026
+  year: 2026
+
+- creator: Kumoy (public map)
+  link: https://app.kumoy.io/public/map/08e0b10e-0efc-4784-b807-9d13aebeabee#1.4/12.6/-27.1
+  year: 2026
+
+- creator: Mapricot
+  link: https://mapricot.com/blog/30daymapchallenge-2026/
+  year: 2026
+
+- creator: Fedir Gontsa
+  link: https://fedir.gontsa.com/maps/30daymapchallenge/2026/
+  year: 2026
+
+- creator: omgames.app
+  link: https://omgames.app/maps
+  year: 2026
+
 - creator: Mapbox
   link: https://www.mapbox.com/30daymapchallenge
   year: 2026
@@ -70,8 +94,8 @@
   year: 2026
   description: Maps for nearly every day of the challenge, from Starlink to Iceland and Sicily.
 
-- creator: bdgroves
-  link: https://brooksgroves.com/30DayMapChallenge/2026/
+- creator: Brooks Groves
+  link: https://brooksgroves.com/blog/30daymapchallenge-2026.html
   year: 2026
   description: Daily maps of Groveland, California and the Pacific Northwest, made with Mapbox.
 
