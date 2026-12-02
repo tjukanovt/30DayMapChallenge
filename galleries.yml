@@ -10,6 +10,70 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Map the Clouds
+  link: https://maptheclouds.com/30-day-map-challenge-2026/
+  year: 2026
+
+- creator: Sara Aharon
+  link: https://saraaharon.github.io/30days.html
+  year: 2026
+  description: Spatial analysis and generative cartography of Romania and Europe, made in Python.
+
+- creator: GvdDool
+  link: https://gvddool.github.io/projects/30dayMapChallenge-2026/index.html
+  year: 2026
+
+- creator: Brian Busch
+  link: https://buschbrian.github.io/projects/30-day-map-challenge-explorer/
+  year: 2026
+
+- creator: daniellecarrick
+  link: https://daniellecarrick.github.io/30-day-map-challenge/
+  year: 2026
+
+- creator: Yanis
+  link: https://yanis-30daymapchallenge.drekky.fr/
+  year: 2026
+
+- creator: chenech-aimen
+  link: https://chenech-aimen.github.io/
+  year: 2026
+  description: Nineteen maps made in QGIS.
+
+- creator: eventmaps.co.uk
+  link: http://eventmaps.co.uk/30daymapchallenge-2026
+  year: 2026
+
+- creator: Rbanism
+  link: https://github.com/Rbanism/30DayMapChallenge2026
+  year: 2026
+  description: Community collection from the Rbanism group, with every map made in R by several contributors.
+
+- creator: Walkably
+  link: https://walkably.org/30daymapchallenge/
+  year: 2026
+  description: Walkability-focused maps, including Hamburg and Vienna.
+
+- creator: TU/e coding café
+  link: https://tue-be-isbe-coding-cafe.github.io/30daymapchallenge-2026/
+  year: 2026
+  description: Group collection from a coding café at Eindhoven University of Technology.
+
+- creator: LylietM
+  link: https://github.com/LylietM/30DayMapChallenge-2026
+  year: 2026
+  description: "Spanish-language maps, mostly of Spain: species, wind, energy and water."
+
+- creator: ECDelmelle
+  link: https://github.com/ECDelmelle/30DayMapChallenge2026
+  year: 2026
+  description: Maps made in R with sf, ggplot2 and tigris, mostly from US data.
+
+- creator: Miguel Ángel Vázquez Varela
+  link: https://github.com/mavazvar95/30DayMapChallenge2026-gallery
+  year: 2026
+  description: Interactive web atlases of Spain and Galicia, from Barcelona and A Coruña to rail and EV charging.
+
 - creator: Esri StoryScape
   link: https://storyscape-esriwhere.hub.arcgis.com/pages/november-2026-thirty-days-of-maps#daily-maps
   year: 2026
