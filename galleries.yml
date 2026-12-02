@@ -27,7 +27,7 @@
   link: https://buschbrian.github.io/projects/30-day-map-challenge-explorer/
   year: 2026
 
-- creator: daniellecarrick
+- creator: Danielle Carrick
   link: https://daniellecarrick.github.io/30-day-map-challenge/
   year: 2026
 
@@ -40,34 +40,24 @@
   year: 2026
   description: Nineteen maps made in QGIS.
 
-- creator: eventmaps.co.uk
+- creator: Clare Seldon
   link: http://eventmaps.co.uk/30daymapchallenge-2026
   year: 2026
-
-- creator: Rbanism
-  link: https://github.com/Rbanism/30DayMapChallenge2026
-  year: 2026
-  description: Community collection from the Rbanism group, with every map made in R by several contributors.
 
 - creator: Walkably
   link: https://walkably.org/30daymapchallenge/
   year: 2026
   description: Walkability-focused maps, including Hamburg and Vienna.
 
-- creator: TU/e coding café
+- creator: BE Coding Café (TU Eindhoven)
   link: https://tue-be-isbe-coding-cafe.github.io/30daymapchallenge-2026/
   year: 2026
   description: Group collection from a coding café at Eindhoven University of Technology.
 
-- creator: LylietM
+- creator: Lidia Sanchez
   link: https://github.com/LylietM/30DayMapChallenge-2026
   year: 2026
   description: "Spanish-language maps, mostly of Spain: species, wind, energy and water."
-
-- creator: ECDelmelle
-  link: https://github.com/ECDelmelle/30DayMapChallenge2026
-  year: 2026
-  description: Maps made in R with sf, ggplot2 and tigris, mostly from US data.
 
 - creator: Miguel Ángel Vázquez Varela
   link: https://github.com/mavazvar95/30DayMapChallenge2026-gallery
@@ -82,10 +72,6 @@
   link: https://30daymapchallenge.kumoy.io/en/2026
   year: 2026
 
-- creator: Kumoy (public map)
-  link: https://app.kumoy.io/public/map/08e0b10e-0efc-4784-b807-9d13aebeabee#1.4/12.6/-27.1
-  year: 2026
-
 - creator: Mapricot
   link: https://mapricot.com/blog/30daymapchallenge-2026/
   year: 2026
@@ -94,7 +80,7 @@
   link: https://fedir.gontsa.com/maps/30daymapchallenge/2026/
   year: 2026
 
-- creator: omgames.app
+- creator: Petri Helo (Operations Management Games)
   link: https://omgames.app/maps
   year: 2026
 
@@ -111,7 +97,12 @@
 - creator: Stamen Design
   link: https://stamen.com/30daymapchallenge-2026-roundup-part-two/
   year: 2026
-  description: Team roundup of Stamen's 2026 maps, linking to the full set on their challenge page.
+  description: Second roundup of Stamen's 2026 team maps.
+
+- creator: Stamen Design
+  link: https://stamen.com/30daymapchallenge-2026-week-one-roundup/
+  year: 2026
+  description: First roundup of Stamen's 2026 team maps, covering the first nine days.
 
 - creator: QWAST-GIS
   link: https://www.qwast-gis.com/l/30daymapchallenge-2026/
@@ -122,11 +113,6 @@
   link: https://walker-data.com/map-challenge-2026
   year: 2026
   description: Thirty maps of energy infrastructure, one for each daily prompt.
-
-- creator: Milan Janosov
-  link: https://milanjanosov.substack.com/p/30daymapchallenge-2026
-  year: 2026
-  description: A selection of 2026 maps with write-ups, starting from points of interest in Budapest.
 
 - creator: Maxwell Howe
   link: https://maxwellhowegis.com/30-day-maps/
@@ -153,11 +139,6 @@
   year: 2026
   description: French-language Quarto site of daily maps from public statistics, built with DuckDB and Observable Plot.
 
-- creator: Melanie van Enter
-  link: https://github.com/mvanenter/map-challenge-2026
-  year: 2026
-  description: Maps for nearly every day of the challenge, from Starlink to Iceland and Sicily.
-
 - creator: Brooks Groves
   link: https://brooksgroves.com/blog/30daymapchallenge-2026.html
   year: 2026
@@ -178,17 +159,17 @@
   year: 2026
   description: Python and R maps, many of Spain, several adapted from credited tutorials.
 
-- creator: cordilleran
+- creator: Graham Watts
   link: https://cordilleran.github.io/MapChallenge2026/
   year: 2026
   description: R maps of rivers, terrain and themed experiments around the Kettle River and Lake Superior.
 
 - creator: Gautami Kasat
-  link: https://github.com/gautamik01/30-day-map-challenge-2026
+  link: https://gautamik01.github.io/30-day-map-challenge-2026/output/
   year: 2026
   description: "Two threads: US data centers and their water, power and climate risk, and city senses, with a notebook per map."
 
-- creator: TrevorKap
+- creator: Trevor Kapuvari
   link: https://github.com/TrevorKap/30DayMapChallenge2026
   year: 2026
   description: Interactive Mapbox GL JS and CARTO web maps on mixed themes, from aurora to subway networks.
