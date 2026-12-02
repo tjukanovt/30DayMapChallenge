@@ -6,7 +6,7 @@ Every November, participants make one map a day for 30 days — each based on a 
 
 > **🌍 [30daymapchallenge.com](https://30daymapchallenge.com)** — themes, community map collections and mapping resources, all in one place.
 
-The 30 themes for the **2026 challenge** are listed below and on [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026/). Add them to your calendar with [`themes.ical`](themes.ical). Themes from past challenges are kept in [`archive/`](archive/). Announcements are also posted on the official [30DayMapChallenge LinkedIn page](https://www.linkedin.com/company/30daymapchallenge/).
+The 30 themes for the **2026 challenge** (1–30 November 2026) are listed below and on [30daymapchallenge.com/2026](https://30daymapchallenge.com/2026/). Add them to your calendar with [`themes.ical`](themes.ical). Themes from past challenges are kept in [`archive/`](archive/). Announcements are also posted on the official [30DayMapChallenge LinkedIn page](https://www.linkedin.com/company/30daymapchallenge/).
 
 ## 2026 themes
 
@@ -79,7 +79,7 @@ Inspiration for the challenge came from [Inktober](https://inktober.com/) and [T
 
 ## Official sponsor
 
-The 2026 challenge is sponsored by [Mapbox](https://www.mapbox.com/). The sponsorship supports the challenge and gives Mapbox visibility in the community. It has no influence on the themes, and you are free to use any tools and data you like. More on [the website](https://30daymapchallenge.com/#official-sponsor).
+The 2026 challenge was sponsored by [Mapbox](https://www.mapbox.com/). The sponsorship supported the challenge and gave Mapbox visibility in the community. It had no influence on the themes, and participants were free to use any tools and data they liked. More on [the website](https://30daymapchallenge.com/#official-sponsor).
 
 ## Merchandise
 
