@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: DartVadius
+  link: https://dartvadius.github.io/30daymapchallenge-2026/
+  year: 2026
+  description: Four days (Lines, Polygons, Vintage, Inside out) as looping clips from Terrella, an interactive globe app.
+
 - creator: Jyoti (@geo_ti)
   link: https://geo-ti.github.io/portfolio/projects/map_ch_2026.html
   year: 2026
