@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Geodat AI (Robert Berry)
+  link: https://maps.geodat.ai/
+  year: 2026
+  description: Thirty-four maps of Wales and beyond, every one built from open data with its method and limits published alongside it.
+
 - creator: Map the Clouds
   link: https://maptheclouds.com/30-day-map-challenge-2026/
   year: 2026
