@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Next Generation Cartographers (NGC)
+  link: https://next-generation-cartographers.github.io/resources/30daymapchallenge/2026/
+  year: 2026
+  description: Team gallery from a group that supports and mentors early career cartographers, where members shared work, gave feedback and learned from each other.
+
 - creator: Map the Clouds
   link: https://maptheclouds.com/30-day-map-challenge-2026/
   year: 2026
