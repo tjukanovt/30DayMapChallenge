@@ -10,6 +10,11 @@
 #   year        - challenge year the collection covers (required)
 #   description - one short sentence about it          (optional)
 
+- creator: Xavier Olive
+  link: https://observablehq.com/@xoolive/-/collection/30-day-map-challenge
+  year: 2026
+  description: Interactive maps and notebooks made with Observable for the 2026 challenge.
+
 - creator: Map the Clouds
   link: https://maptheclouds.com/30-day-map-challenge-2026/
   year: 2026
