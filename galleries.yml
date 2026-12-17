@@ -249,6 +249,11 @@
   year: 2026
   description: A collection of maps made with RustGIS for the 2026 challenge.
 
+- creator: Majed Turkistani
+  link: https://github.com/DrMajed86/30Day-Map-Challenge-2026
+  year: 2026
+  description: Thirty science-based maps on environmental, geological, climate and urban questions around the world, made in R, with one drawn by hand.
+
 - creator: Florent RICHARD
   link: https://florentrichard.codeberg.page/30daymapchallenge/2025.html
   year: 2025
