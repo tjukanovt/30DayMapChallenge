@@ -32,6 +32,8 @@ You can use **whatever data you want.** Here are a few sources which could help 
 - [GIS data repositories spreadsheet by Karen Payne](https://docs.google.com/spreadsheets/d/1utQRlrX3lJniBjWE3rNjLZeTRsbjH-zdjxNmXhhvO9Q/edit#gid=47)
 - [Data is Plural](https://www.data-is-plural.com/)
 	- The best data newsletter out there with an awesome archive including also some very obscure datasets. 
+- [Japan Tea Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data)
+	- Open CC BY 4.0 geospatial dataset covering 19 Japanese green tea-producing prefectures as RFC 7946 GeoJSON, CSV, and JSON (sourced from MAFF / Japan PDL 1.0), plus a 14-row Shincha first-harvest calendar and reference atlas.
 
 ## Tools
 
