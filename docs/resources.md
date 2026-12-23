@@ -32,6 +32,8 @@ You can use **whatever data you want.** Here are a few sources which could help 
 - [GIS data repositories spreadsheet by Karen Payne](https://docs.google.com/spreadsheets/d/1utQRlrX3lJniBjWE3rNjLZeTRsbjH-zdjxNmXhhvO9Q/edit#gid=47)
 - [Data is Plural](https://www.data-is-plural.com/)
 	- The best data newsletter out there with an awesome archive including also some very obscure datasets. 
+- [CountyMapFinder US Multi-County ZCTA5 Dataset](https://countymapfinder.com/research/multi-county-zip-codes/)
+	- Open CC BY 4.0 CSV and JSON tables covering all 10,195 US ZIP Code Tabulation Areas that cross county or state lines, reconciled from 2020 Census ZCTA5 files to 2024 TIGER/Line county boundaries (including Connecticut's 9 Planning Regions), with CORS enabled and no login required.
 
 ## Tools
 
